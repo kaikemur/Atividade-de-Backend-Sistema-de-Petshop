@@ -5,11 +5,15 @@
   "type": "module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "cls && node server.js"
+    "dev": "cls && node server.js",
+    "studio": "npx prisma studio"
+  },
+  "prisma": {
+    "seed": "node prisma/seed.js"
   },
   "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "author": "kaike",
+  "license": "MIT",
   "description": "Desenvolver um backend em Node.js utilizando Prisma ORM e PostgreSQL, simulando o sistema de um Petshop.",
   "dependencies": {
     "@prisma/client": "^6.16.3",
@@ -17,5 +21,8 @@
     "express": "^5.1.0",
     "nodemon": "^3.1.10",
     "prisma": "^6.16.3"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^10.1.0"
   }
 }

@@ -1,5 +1,6 @@
 import express from "express";
 import dotenv from "dotenv";
+import petsRoutes from './src/routes/petsRoutes.js'
 
 const app =express();
 app.use(express.json());
@@ -12,7 +13,7 @@ app.get("/",(req,res)=> {
     res.send("servidor funcionando 🚀")
 })
 
-
+app.use('/pets',petsRoutes)
 
 app.listen(serverPort,() => {
     console.log(`servidor rodando em http://localhost:${serverPort}`);
