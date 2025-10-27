@@ -12,7 +12,7 @@ async function main() {
   const pets = [];
   const especies = ['Cachorro', 'Gato', 'Pássaro', 'Peixe', 'Hamster'];
 
-  for (let i = 0; i < 20; i++) {
+  for (let i = 0; i < 50; i++) {
     const especieAleatoria = faker.helpers.arrayElement(especies);
     let nomeAleatorio;
     // Adapta o nome gerado pelo faker à espécie do pet
@@ -41,7 +41,7 @@ async function main() {
     data: pets,
   });
 
-  console.log('Seeding concluído! 20 pets foram criados.');
+  console.log('Seeding concluído! 50 pets foram criados.');
 }
 
 main()
