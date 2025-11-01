@@ -6,7 +6,8 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "cls && node server.js",
-    "studio": "npx prisma studio"
+    "studio": "npx prisma studio",
+    "start": "node server.js"
   },
   "prisma": {
     "seed": "node prisma/seed.js"
@@ -24,5 +25,13 @@
   },
   "devDependencies": {
     "@faker-js/faker": "^10.1.0"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kaikemur/Atividade-de-Backend-Sistema-de-Petshop.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kaikemur/Atividade-de-Backend-Sistema-de-Petshop/issues"
+  },
+  "homepage": "https://github.com/kaikemur/Atividade-de-Backend-Sistema-de-Petshop#readme"
 }

@@ -14,3 +14,29 @@ export const findAll = async () => {
         where: {id: Number(id) }
     });
   }
+  export const createPet = async (dados) => {
+    return await prisma.pet.create({
+        data: {
+            nome: dados.nome,
+            especie: dados.especie,
+            idade: dados.idade,
+            dono: dados.dono
+        }
+    });
+  }
+  export const updatePet = async (id, dados) => {
+    return await prisma.pet.update({
+        where: { id: Number (id) },
+        data: {
+          ...(dados.nome && { nome: dados.nome }),
+          ...(dados.especie && { especie: dados.especie }),
+          ...(dados.idade && { idade: dados.idade }),
+          ...(dados.dono && { dono: dados.dono }),
+        }
+    });
+  }
+  export const deletePet = async (id) => {
+    return await prisma.pet.delete({
+        where: { id: Number (id) }
+    });
+  }
